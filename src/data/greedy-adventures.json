@@ -1,0 +1,506 @@
+{
+  "_source": "greedyadventures.com homepage, destination/experience pages, /terms and /cancellations, captured 2026-12-09.",
+  "brand": {
+    "name": "Greedy Adventures",
+    "tagline": "Skydive around the world",
+    "heroHeading": "Find your kind of adventure",
+    "logo": "https://v2studio.greedyadventures.com/brand/greedy-adventures.png",
+    "heroImage": "https://images.unsplash.com/photo-1659901992446-832c80b26354?auto=format&fit=crop&w=2400&q=80",
+    "finaleImage": "https://images.unsplash.com/photo-1659221876406-31a3746f41b9?auto=format&fit=crop&w=2000&q=80"
+  },
+  "contact": {
+    "whatsapp": "+91 95357 68554",
+    "email": "anubhav.agwl@gmail.com",
+    "instagram": "@greedy_adventures"
+  },
+  "promises": [
+    {
+      "id": "vetted",
+      "title": "Vetted dropzones",
+      "subtitle": "Licensed. Rated. Checked."
+    },
+    {
+      "id": "whatsapp",
+      "title": "Pick your date",
+      "subtitle": "Confirmed on WhatsApp"
+    },
+    {
+      "id": "price",
+      "title": "The price you see",
+      "subtitle": "No surprises at the desk"
+    },
+    {
+      "id": "weather",
+      "title": "Free weather reschedule",
+      "subtitle": "Or your money back"
+    }
+  ],
+  "destinations": [
+    {
+      "id": "pattaya",
+      "name": "Pattaya",
+      "country": "Thailand",
+      "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/1x1/th.svg",
+      "altitude": "13,000 ft",
+      "fromPrice": "฿9,500",
+      "image": "https://images.unsplash.com/photo-1644902617098-45abe72a7445?auto=format&fit=crop&w=900&q=80",
+      "alt": "The carved wooden Sanctuary of Truth temple in Pattaya",
+      "url": "https://greedyadventures.com/destinations/pattaya",
+      "soon": false
+    },
+    {
+      "id": "nepal",
+      "name": "Nepal",
+      "country": "Nepal",
+      "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/1x1/np.svg",
+      "altitude": "10,000 ft",
+      "fromPrice": "US$400",
+      "image": "https://images.unsplash.com/photo-1582466520428-6241f6cae6a9?auto=format&fit=crop&w=900&q=80",
+      "alt": "The snow-capped Machapuchare peak above Pokhara, Nepal",
+      "url": "https://greedyadventures.com/destinations/nepal",
+      "soon": false
+    },
+    {
+      "id": "mount-abu",
+      "name": "Mount Abu",
+      "country": "India",
+      "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/1x1/in.svg",
+      "altitude": "10,000 ft",
+      "fromPrice": "₹29,999",
+      "image": "https://images.unsplash.com/photo-1630825828191-6f14ad0b84b8?auto=format&fit=crop&w=900&q=80",
+      "alt": "Nakki Lake and the hills of Mount Abu",
+      "url": "https://greedyadventures.com/destinations/mount-abu",
+      "soon": false
+    },
+    {
+      "id": "dubai",
+      "name": "Dubai",
+      "country": "UAE",
+      "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/1x1/ae.svg",
+      "altitude": "13,000 ft",
+      "fromPrice": "AED 2,199",
+      "image": "https://images.unsplash.com/photo-1640968272493-8bc83db2cf41?auto=format&fit=crop&w=900&q=80",
+      "alt": "A tandem skydiver in freefall above Palm Jumeirah, Dubai",
+      "url": "https://greedyadventures.com/destinations/dubai",
+      "soon": false
+    },
+    {
+      "id": "indonesia",
+      "name": "Indonesia",
+      "country": "Indonesia",
+      "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/1x1/id.svg",
+      "altitude": null,
+      "fromPrice": null,
+      "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80",
+      "alt": "A multi-tiered Balinese temple reflected in a calm lake in Bali, Indonesia",
+      "url": "https://greedyadventures.com/destinations/indonesia",
+      "soon": true
+    },
+    {
+      "id": "russia",
+      "name": "Russia",
+      "country": "Russia",
+      "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/1x1/ru.svg",
+      "altitude": null,
+      "fromPrice": null,
+      "image": "https://images.unsplash.com/photo-1520106212299-d99c443e4568?auto=format&fit=crop&w=900&q=80",
+      "alt": "Saint Basil's Cathedral in Moscow, Russia, lit up against the night sky",
+      "url": "https://greedyadventures.com/destinations/russia",
+      "soon": true
+    }
+  ],
+  "packages": [
+    {
+      "id": "dubai-palm-tandem",
+      "name": "Palm Tandem Skydive",
+      "kind": "tandem",
+      "shortLocation": "Dubai",
+      "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/4x3/ae.svg",
+      "location": "Palm Dropzone, Dubai, UAE",
+      "price": "AED 2,749",
+      "altitude": "13,000 ft",
+      "freefall": null,
+      "duration": "4 hours",
+      "badge": "Photos and edited video",
+      "summary": "See Palm Jumeirah from freefall on a tandem skydive with an instructor, photographs, and an edited film.",
+      "included": [
+        "Tandem instructor and equipment",
+        "Skydive photographs",
+        "3-minute edited video",
+        "Insurance"
+      ],
+      "notIncluded": [
+        "Hotel transfers and airfare"
+      ],
+      "tiers": [
+        { "name": "Photos & Video", "price": "AED 2,749", "note": "Tandem jump over the Palm with photos and 3-min edited video" }
+      ],
+      "image": "https://v2studio.greedyadventures.com/api/public/media/c3792264-83ad-49ca-9124-ff64156dbbc6",
+      "video": "https://v2studio.greedyadventures.com/api/public/media/df80daee-c5a9-4173-999a-26a1e28832a9",
+      "url": "https://greedyadventures.com/destinations/dubai/palm-tandem-skydive-dubai"
+    },
+    {
+      "id": "pattaya-tandem",
+      "name": "Sea View Tandem Skydive",
+      "kind": "tandem",
+      "shortLocation": "Pattaya",
+      "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/4x3/th.svg",
+      "location": "Pattaya, Thailand",
+      "price": "฿9,500",
+      "altitude": "13,000 ft",
+      "freefall": "60s",
+      "duration": "4-5 hours",
+      "badge": "60s freefall",
+      "summary": "Jump from 13,000 ft with sweeping views of the coastline and Gulf of Thailand. No prior experience needed.",
+      "included": [
+        "Tandem jump from 13,000 feet",
+        "Safety briefing and aircraft ascent",
+        "Tandem instructor and equipment",
+        "First-jump certificate",
+        "Insurance"
+      ],
+      "notIncluded": [
+        "Video and photo packages (available on Deluxe ฿12,500, VIP ฿14,000, Double Cameraman ฿20,000)",
+        "Accommodation and personal expenses"
+      ],
+      "tiers": [
+        { "name": "ECO", "price": "฿9,500", "note": "Standard tandem jump, certificate, insurance (no video)" },
+        { "name": "Deluxe", "price": "฿12,500", "note": "Tandem jump with instructor handycam video" },
+        { "name": "VIP", "price": "฿14,000", "note": "Handycam + personal cameraman, photos & edited video" },
+        { "name": "Double Cameraman", "price": "฿20,000", "note": "Two personal cameramen + handycam + photos & edited video" }
+      ],
+      "image": "https://v2studio.greedyadventures.com/api/public/media/712ce8e8-5a4a-49db-9dbb-bdcfa8193b9c",
+      "video": "https://v2studio.greedyadventures.com/api/public/media/bc2d1004-2e30-4ce5-9d79-617c5c7a876d",
+      "url": "https://greedyadventures.com/destinations/pattaya/sea-view-tandem-skydive-pattaya"
+    },
+    {
+      "id": "mount-abu-tandem",
+      "name": "Tandem Skydive, Mount Abu",
+      "kind": "tandem",
+      "shortLocation": "Mount Abu",
+      "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/4x3/in.svg",
+      "location": "Mount Abu / Abu Road, Rajasthan, India",
+      "price": "₹35,400",
+      "altitude": "about 10,000 ft",
+      "freefall": null,
+      "duration": "3-4 hours",
+      "badge": "Handycam included",
+      "summary": "Experience a tandem skydive above the Aravalli landscape at Abu Road from a GippsAero GA8 Airvan.",
+      "included": [
+        "Safety briefing and equipment",
+        "Tandem instructor",
+        "Freefall, parachute descent and landing",
+        "First-jump certificate",
+        "Handcam video recording"
+      ],
+      "notIncluded": [
+        "Participant insurance"
+      ],
+      "tiers": [
+        { "name": "Handycam Video", "price": "₹35,400", "note": "Tandem jump with instructor-recorded handcam video" },
+        { "name": "Outside Cameraman", "price": "₹47,200", "note": "Tandem jump filmed by a separate outside cameraman" }
+      ],
+      "image": "https://v2studio.greedyadventures.com/api/public/media/f6240ed8-204e-4df2-989d-34694b2378e6",
+      "video": "https://v2studio.greedyadventures.com/api/public/media/8063b369-fa80-4da0-9544-f21646e21139",
+      "url": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving"
+    },
+    {
+      "id": "pokhara-tandem",
+      "name": "Tandem Skydive, Pokhara",
+      "kind": "tandem",
+      "shortLocation": "Nepal",
+      "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/4x3/np.svg",
+      "location": "Pokhara, Nepal (Annapurna and Phewa Lake)",
+      "price": "$750",
+      "altitude": "13,000 ft, as advertised",
+      "freefall": null,
+      "duration": "3 hours",
+      "badge": "Annapurna views",
+      "summary": "Helicopter exit above Pokhara with panoramic views of Phewa Lake and the Annapurna Himalayan range.",
+      "included": [
+        "Tandem jump from 13,000 ft",
+        "Instructor handcam video",
+        "Hotel pickup and drop in Pokhara",
+        "Jump Certificate",
+        "Insurance"
+      ],
+      "notIncluded": [
+        "Airfare to Pokhara and personal expenses"
+      ],
+      "tiers": [
+        { "name": "Deluxe", "price": "$750", "note": "Tandem jump + instructor handcam + Pokhara transfers" },
+        { "name": "VIP", "price": "$900", "note": "Handcam + 1 dedicated camera flyer + edited reel" },
+        { "name": "Platinum", "price": "$1,200", "note": "Handcam + 2 camera flyers + first-slot priority" }
+      ],
+      "image": "https://v2studio.greedyadventures.com/api/public/media/82db9a6f-c4ee-4dd8-b228-fb02614a97a7",
+      "video": "https://v2studio.greedyadventures.com/api/public/media/ec03d4d9-6cd6-4ec1-adc2-87986082d1f8",
+      "url": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal"
+    },
+    {
+      "id": "pattaya-aff",
+      "name": "AFF Course",
+      "kind": "course",
+      "shortLocation": "Pattaya",
+      "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/4x3/th.svg",
+      "location": "Pattaya, Thailand",
+      "price": "฿85,800",
+      "altitude": "13,000 ft",
+      "freefall": null,
+      "duration": "8 days",
+      "badge": "7 Jumps",
+      "summary": "Accelerated Freefall beginner student course: start with ground school and progress through AFF levels 1-7.",
+      "included": [
+        "Introductory tandem jump",
+        "On-site ground school",
+        "AFF levels 1-7 (7 jumps)",
+        "Instructor briefings and feedback",
+        "Student equipment rental",
+        "Radio-assisted landings"
+      ],
+      "notIncluded": [
+        "Full A License progression beyond AFF",
+        "Accommodation, flights, meals, USPA fees and repeat jumps"
+      ],
+      "tiers": [
+        { "name": "AFF Course", "price": "฿85,800", "note": "8-day Accelerated Freefall levels 1-7 with gear rental" }
+      ],
+      "image": "https://v2studio.greedyadventures.com/api/public/media/d28150b3-a99f-48ba-986d-5d1def03691e",
+      "video": "https://v2studio.greedyadventures.com/api/public/media/24a48016-dd8d-4ee8-ae5f-1993ef4cf4e3",
+      "url": "https://greedyadventures.com/destinations/pattaya/aff-course-pattaya"
+    },
+    {
+      "id": "pattaya-a-license",
+      "name": "A License Course",
+      "kind": "course",
+      "shortLocation": "Pattaya",
+      "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/4x3/th.svg",
+      "location": "Pattaya, Thailand",
+      "price": "฿155,800",
+      "altitude": "13,000 ft",
+      "freefall": null,
+      "duration": "16 days",
+      "badge": "25 Jumps",
+      "summary": "Train toward your USPA A License in Pattaya with ground school, 25 jumps, canopy control, and packing skills.",
+      "included": [
+        "Tandem jump and ground school",
+        "25 jumps toward USPA A License",
+        "Instructor-led training jumps",
+        "Student equipment rental",
+        "Packing and radio-assisted landings"
+      ],
+      "notIncluded": [
+        "Accommodation, flights, meals",
+        "USPA membership/license fees and any repeat jumps"
+      ],
+      "tiers": [
+        { "name": "A License Course", "price": "฿155,800", "note": "16-day USPA A License pathway (25 jumps)" }
+      ],
+      "image": "https://v2studio.greedyadventures.com/api/public/media/f69dea6e-c0f4-4201-b63f-7c5e9cd6809d",
+      "video": "https://v2studio.greedyadventures.com/api/public/media/375f9391-3d65-48a6-9ef5-a635904de17e",
+      "url": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya"
+    }
+  ],
+  "destinationsFrom": {
+    "Pattaya": "฿9,500, altitude 13,000 ft",
+    "Nepal": "US$400, altitude 10,000 ft",
+    "Mount Abu": "₹29,999, altitude 10,000 ft",
+    "Dubai": "AED 2,199, altitude 13,000 ft",
+    "Indonesia": null,
+    "Russia": null
+  },
+  "media": [
+    {
+      "id": "dubai-video",
+      "type": "video",
+      "src": "https://v2studio.greedyadventures.com/api/public/media/df80daee-c5a9-4173-999a-26a1e28832a9",
+      "poster": "https://v2studio.greedyadventures.com/api/public/media/c3792264-83ad-49ca-9124-ff64156dbbc6",
+      "location": "Dubai, UAE",
+      "title": "Palm Tandem Skydive",
+      "caption": "Tandem skydive over Palm Jumeirah: exit, freefall, canopy and landing by the Marina skyline"
+    },
+    {
+      "id": "pattaya-video",
+      "type": "video",
+      "src": "https://v2studio.greedyadventures.com/api/public/media/bc2d1004-2e30-4ce5-9d79-617c5c7a876d",
+      "poster": "https://v2studio.greedyadventures.com/api/public/media/712ce8e8-5a4a-49db-9dbb-bdcfa8193b9c",
+      "location": "Pattaya, Thailand",
+      "title": "Sea View Tandem Skydive",
+      "caption": "Climb over the Gulf of Thailand, exit at 13,000 ft, and enjoy 60 seconds of coastal freefall"
+    },
+    {
+      "id": "mount-abu-video",
+      "type": "video",
+      "src": "https://v2studio.greedyadventures.com/api/public/media/8063b369-fa80-4da0-9544-f21646e21139",
+      "poster": "https://v2studio.greedyadventures.com/api/public/media/f6240ed8-204e-4df2-989d-34694b2378e6",
+      "location": "Mount Abu, India",
+      "title": "Tandem Skydive — Mount Abu",
+      "caption": "Golden-hour take-off, freefall above the clouds and canopy flight over the valley"
+    },
+    {
+      "id": "pokhara-video",
+      "type": "video",
+      "src": "https://v2studio.greedyadventures.com/api/public/media/ec03d4d9-6cd6-4ec1-adc2-87986082d1f8",
+      "poster": "https://v2studio.greedyadventures.com/api/public/media/82db9a6f-c4ee-4dd8-b228-fb02614a97a7",
+      "location": "Pokhara, Nepal",
+      "title": "Tandem Skydive — Pokhara",
+      "caption": "Helicopter exit and tandem freefall above Pokhara hills with the Annapurna range behind"
+    },
+    {
+      "id": "thailand-reel",
+      "type": "video",
+      "src": "https://greedyadventures.com/media/reels/thailand_tandem2.mp4",
+      "poster": "https://greedyadventures.com/media/reels/thailand_tandem2.jpg",
+      "location": "Thailand",
+      "title": "Tandem jump",
+      "caption": "Out the door at 13,000 ft and straight into the clouds."
+    },
+    {
+      "id": "india-reel",
+      "type": "video",
+      "src": "https://greedyadventures.com/media/reels/india_tandem2.mp4",
+      "poster": "https://greedyadventures.com/media/reels/india_tandem2.jpg",
+      "location": "India",
+      "title": "Tandem jump",
+      "caption": "Nervous on the ground, high-fives after."
+    },
+    {
+      "id": "aff-video",
+      "type": "video",
+      "src": "https://v2studio.greedyadventures.com/api/public/media/24a48016-dd8d-4ee8-ae5f-1993ef4cf4e3",
+      "poster": "https://v2studio.greedyadventures.com/api/public/media/d28150b3-a99f-48ba-986d-5d1def03691e",
+      "location": "Pattaya, Thailand",
+      "title": "AFF Course",
+      "caption": "A student leaving the plane on an instructor-assisted jump above the coast"
+    },
+    {
+      "id": "a-license-video",
+      "type": "video",
+      "src": "https://v2studio.greedyadventures.com/api/public/media/375f9391-3d65-48a6-9ef5-a635904de17e",
+      "poster": "https://v2studio.greedyadventures.com/api/public/media/f69dea6e-c0f4-4201-b63f-7c5e9cd6809d",
+      "location": "Pattaya, Thailand",
+      "title": "A License Course",
+      "caption": "A solo student in freefall above clouds and coastline"
+    },
+    {
+      "id": "dubai-photo",
+      "type": "image",
+      "src": "https://v2studio.greedyadventures.com/api/public/media/c3792264-83ad-49ca-9124-ff64156dbbc6",
+      "poster": null,
+      "location": "Dubai, UAE",
+      "title": "Palm Jumeirah Freefall",
+      "caption": "A tandem pair in freefall directly above Palm Jumeirah"
+    },
+    {
+      "id": "pattaya-photo",
+      "type": "image",
+      "src": "https://v2studio.greedyadventures.com/api/public/media/712ce8e8-5a4a-49db-9dbb-bdcfa8193b9c",
+      "poster": null,
+      "location": "Pattaya, Thailand",
+      "title": "Gulf of Thailand Canopy",
+      "caption": "Freefall and coastal canopy views over Pattaya"
+    },
+    {
+      "id": "mount-abu-photo",
+      "type": "image",
+      "src": "https://v2studio.greedyadventures.com/api/public/media/f6240ed8-204e-4df2-989d-34694b2378e6",
+      "poster": null,
+      "location": "Mount Abu, India",
+      "title": "Mount Abu Aircraft Exit",
+      "caption": "Tandem skydiver and instructor exiting an aircraft above Mount Abu"
+    },
+    {
+      "id": "pokhara-photo",
+      "type": "image",
+      "src": "https://v2studio.greedyadventures.com/api/public/media/82db9a6f-c4ee-4dd8-b228-fb02614a97a7",
+      "poster": null,
+      "location": "Pokhara, Nepal",
+      "title": "Pokhara Helicopter Jump",
+      "caption": "Tandem pair exiting a red helicopter above the Pokhara valley"
+    },
+    {
+      "id": "hero",
+      "type": "image",
+      "src": "https://images.unsplash.com/photo-1659901992446-832c80b26354?auto=format&fit=crop&w=1200&q=80",
+      "poster": null,
+      "location": "Greedy Adventures",
+      "title": "First Jump Horizon",
+      "caption": "A camera flyer and a tandem pair in freefall high above the horizon"
+    }
+  ],
+  "reels": [
+    {
+      "id": "reel-thailand-1",
+      "country": "Thailand",
+      "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/1x1/th.svg",
+      "title": "Tandem jump",
+      "caption": "Out the door at 13,000 ft and straight into the clouds.",
+      "poster": "https://greedyadventures.com/media/reels/thailand_tandem2.jpg",
+      "video": "https://greedyadventures.com/media/reels/thailand_tandem2.mp4"
+    },
+    {
+      "id": "reel-india-1",
+      "country": "India",
+      "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/1x1/in.svg",
+      "title": "Tandem jump",
+      "caption": "Nervous on the ground, high-fives after.",
+      "poster": "https://greedyadventures.com/media/reels/india_tandem2.jpg",
+      "video": "https://greedyadventures.com/media/reels/india_tandem2.mp4"
+    },
+    {
+      "id": "reel-thailand-2",
+      "country": "Thailand",
+      "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/1x1/th.svg",
+      "title": "A License course",
+      "caption": "First freefall, an instructor holding on.",
+      "poster": "https://greedyadventures.com/media/reels/thailand_student_1.jpg",
+      "video": "https://greedyadventures.com/media/reels/thailand_student_1.mp4"
+    },
+    {
+      "id": "reel-russia-1",
+      "country": "Russia",
+      "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/1x1/ru.svg",
+      "title": "Wind tunnel",
+      "caption": "Head-down flying indoors, no plane needed.",
+      "poster": "https://greedyadventures.com/media/reels/russia_windtunnel.jpg",
+      "video": "https://greedyadventures.com/media/reels/russia_windtunnel.mp4"
+    },
+    {
+      "id": "reel-thailand-3",
+      "country": "Thailand",
+      "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/1x1/th.svg",
+      "title": "Tandem jump",
+      "caption": "Pulling faces in the plane, all smiles under canopy.",
+      "poster": "https://greedyadventures.com/media/reels/thailand3.jpg",
+      "video": "https://greedyadventures.com/media/reels/thailand3.mp4"
+    },
+    {
+      "id": "reel-india-2",
+      "country": "India",
+      "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/1x1/in.svg",
+      "title": "Tandem jump",
+      "caption": "A first jump with friends and a soft landing.",
+      "poster": "https://greedyadventures.com/media/reels/india_tandem.jpg",
+      "video": "https://greedyadventures.com/media/reels/india_tandem.mp4"
+    }
+  ],
+  "policies": {
+    "tandemRequirements": [
+      "Tandem jumpers must be 18 or older and bring valid photo ID (an experience page may allow younger people with a guardian)",
+      "General tandem weight limit is 100 kg; in Dubai women are up to 90 kg and BMI 27.5, men up to 100 kg and BMI 30 (including clothing and shoes); it is a harness and canopy limit and cannot be waived",
+      "Declare any heart or respiratory condition, recent surgery, pregnancy, or regular medication",
+      "No one under the influence of alcohol or drugs may jump; no refund in that case",
+      "Wear athletic clothing and lace-up sports shoes; protective goggles fit over glasses or contact lenses"
+    ],
+    "operatorFinalSay": "The Operator's safety rules, weight limits and medical requirements apply on the day and are final. The instructor or pilot can delay, shorten or stop an activity, or decline a participant, on safety grounds.",
+    "payment": "Nothing is charged on the website and no card details are entered. Payment is usually made to the Operator on the day. Courses and fixed-date trips may ask for a deposit, shown at booking.",
+    "booking": "A booking is a request for a date and time. It is confirmed once Greedy Adventures confirms it with the Operator on WhatsApp.",
+    "weather": "If weather stops a jump: wait for the next window the same day, move to any other date, or take a full refund. No fee.",
+    "cancelTandem": "More than 48 hours' notice: nothing to pay. Inside 48 hours a charge may apply and is stated before anything is confirmed.",
+    "cancelCourse": "More than 7 days before start: deposit refunded in full. Inside 7 days it may be held. Once a course has started it is not refundable but can usually be paused and resumed in the same season.",
+    "noShow": "A no-show is treated as a same-day cancellation and is not refunded.",
+    "operatorCancels": "If Greedy Adventures or the Operator cancels for a reason other than weather or safety, the customer chooses a full refund or another date; any extra cost is covered by Greedy Adventures.",
+    "media": "Photo and video packages are shot by the Operator (same-day handover on site, or emailed within 48 hours in Dubai). If equipment fails and no usable footage exists, that part of the price is refunded.",
+    "insurance": "Travel insurance that explicitly covers skydiving is strongly recommended; many standard policies exclude it.",
+    "callback": "Anything else: leave a number and a person calls back."
+  }
+}
